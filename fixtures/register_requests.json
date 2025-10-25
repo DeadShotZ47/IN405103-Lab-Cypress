@@ -1,0 +1,102 @@
+[
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.0@example.com",
+      "password": "123456"
+    }
+  },
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.1@example.com",
+      "password": "123456"
+    }
+  },
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.2@example.com",
+      "password": "123456"
+    }
+  },
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.3@example.com",
+      "password": "123456"
+    }
+  },
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.4@example.com",
+      "password": "123456"
+    }
+  },
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.5@example.com",
+      "password": "123456"
+    }
+  },
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.6@example.com",
+      "password": "123456"
+    }
+  },
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.7@example.com",
+      "password": "123456"
+    }
+  },
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.8@example.com",
+      "password": "123456"
+    }
+  },
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.9@example.com",
+      "password": "123456"
+    }
+  }
+]

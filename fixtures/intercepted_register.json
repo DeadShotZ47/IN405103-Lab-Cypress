@@ -1,0 +1,34 @@
+[
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "AAA",
+      "lastName": "BBB",
+      "email": "aaa_1761376294700@gmail.com",
+      "password": "123456"
+    },
+    "responseBody": {
+      "_id": "68fc782b9a4401091f45531b",
+      "firstName": "AAA",
+      "lastName": "BBB",
+      "email": "aaa_1761376294700@gmail.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmM3ODJiOWE0NDAxMDkxZjQ1NTMxYiIsImlhdCI6MTc2MTM3NjMwMCwiZXhwIjoxNzYxMzc5OTAwfQ.Qbh9zpPmE8E1D5oUMwl0rL70S7MO2rlV_sXgBtfaDek"
+    },
+    "statusCode": 201
+  },
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Fail",
+      "lastName": "Case",
+      "email": "boss2@gmail.com",
+      "password": "123456"
+    },
+    "responseBody": {
+      "message": "User already exists"
+    },
+    "statusCode": 400
+  }
+]

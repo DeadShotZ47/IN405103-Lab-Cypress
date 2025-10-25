@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/login",
+    "method": "POST",
+    "requestBody": {
+      "email": "aaa@gmail.com",
+      "password": "123456"
+    },
+    "responseBody": {
+      "_id": "68d77525371db98a3da5975b",
+      "firstName": "AAA",
+      "lastName": "BBB",
+      "email": "aaa@gmail.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZDc3NTI1MzcxZGI5OGEzZGE1OTc1YiIsImlhdCI6MTc2MTM3NjI5MiwiZXhwIjoxNzYxMzc5ODkyfQ.X3HqjykcrFHUd_ygfrUF75I4uCS0tbEPxeEA5ukTh8o"
+    },
+    "statusCode": 200
+  },
+  {
+    "url": "https://robot-lab.onrender.com/api/auth/login",
+    "method": "POST",
+    "requestBody": {
+      "email": "wrong@gmail.com",
+      "password": "wrongpass"
+    },
+    "responseBody": {
+      "message": "Invalid email or password"
+    },
+    "statusCode": 401
+  }
+]

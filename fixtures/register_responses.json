@@ -1,0 +1,192 @@
+[
+  {
+    "index": 0,
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.0@example.com",
+      "password": "123456"
+    },
+    "statusCode": 201,
+    "body": {
+      "_id": "68fc74289a4401091f4552b1",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.0@example.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmM3NDI4OWE0NDAxMDkxZjQ1NTJiMSIsImlhdCI6MTc2MTM3NTI3MiwiZXhwIjoxNzYxMzc4ODcyfQ.yWcBIp5JHD7HTA4vqq41Oo7-mPB5snPYnZR_jph59B8"
+    }
+  },
+  {
+    "index": 1,
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.1@example.com",
+      "password": "123456"
+    },
+    "statusCode": 201,
+    "body": {
+      "_id": "68fc74299a4401091f4552b4",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.1@example.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmM3NDI5OWE0NDAxMDkxZjQ1NTJiNCIsImlhdCI6MTc2MTM3NTI3MywiZXhwIjoxNzYxMzc4ODczfQ.z3PwxQ5KFKQzQcmmdnxld04AzbCecLR2E4JKigwH4fs"
+    }
+  },
+  {
+    "index": 2,
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.2@example.com",
+      "password": "123456"
+    },
+    "statusCode": 201,
+    "body": {
+      "_id": "68fc742a9a4401091f4552b7",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.2@example.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmM3NDJhOWE0NDAxMDkxZjQ1NTJiNyIsImlhdCI6MTc2MTM3NTI3NCwiZXhwIjoxNzYxMzc4ODc0fQ.iFHHE-fA-d_6-zDacs8XJsGkOGXRUEEXXdjLIFnBXzY"
+    }
+  },
+  {
+    "index": 3,
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.3@example.com",
+      "password": "123456"
+    },
+    "statusCode": 201,
+    "body": {
+      "_id": "68fc742b9a4401091f4552ba",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.3@example.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmM3NDJiOWE0NDAxMDkxZjQ1NTJiYSIsImlhdCI6MTc2MTM3NTI3NiwiZXhwIjoxNzYxMzc4ODc2fQ.2uVyMuD2PmkBga9LA3eXFbdKPieqx5Wo3cXwsoWNMBc"
+    }
+  },
+  {
+    "index": 4,
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.4@example.com",
+      "password": "123456"
+    },
+    "statusCode": 201,
+    "body": {
+      "_id": "68fc742c9a4401091f4552bd",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.4@example.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmM3NDJjOWE0NDAxMDkxZjQ1NTJiZCIsImlhdCI6MTc2MTM3NTI3NywiZXhwIjoxNzYxMzc4ODc3fQ.BzHY9vmJNU0icTyFIbI0-iccJIQTnvawMq7XOAeU1P4"
+    }
+  },
+  {
+    "index": 5,
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.5@example.com",
+      "password": "123456"
+    },
+    "statusCode": 201,
+    "body": {
+      "_id": "68fc742d9a4401091f4552c0",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.5@example.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmM3NDJkOWE0NDAxMDkxZjQ1NTJjMCIsImlhdCI6MTc2MTM3NTI3OCwiZXhwIjoxNzYxMzc4ODc4fQ.v_rVjpj5TgcWwXEqZD-MhW8hutMDA27bVLM6OXeems0"
+    }
+  },
+  {
+    "index": 6,
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.6@example.com",
+      "password": "123456"
+    },
+    "statusCode": 201,
+    "body": {
+      "_id": "68fc742e9a4401091f4552c3",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.6@example.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmM3NDJlOWE0NDAxMDkxZjQ1NTJjMyIsImlhdCI6MTc2MTM3NTI3OSwiZXhwIjoxNzYxMzc4ODc5fQ.lXwT4CMByqfk3Dmx_LlPqrD08Li6X_AFewgHL-NF8vA"
+    }
+  },
+  {
+    "index": 7,
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.7@example.com",
+      "password": "123456"
+    },
+    "statusCode": 201,
+    "body": {
+      "_id": "68fc742f9a4401091f4552c6",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.7@example.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmM3NDJmOWE0NDAxMDkxZjQ1NTJjNiIsImlhdCI6MTc2MTM3NTI4MCwiZXhwIjoxNzYxMzc4ODgwfQ.rnP35OBMfbzlQttfYBZfu29eyH7Zdpci7-RDBkbeiIk"
+    }
+  },
+  {
+    "index": 8,
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.8@example.com",
+      "password": "123456"
+    },
+    "statusCode": 201,
+    "body": {
+      "_id": "68fc74309a4401091f4552c9",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.8@example.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmM3NDMwOWE0NDAxMDkxZjQ1NTJjOSIsImlhdCI6MTc2MTM3NTI4MSwiZXhwIjoxNzYxMzc4ODgxfQ.gtSyoay0oCMpAE_QSUsx35PkGbt7r1qbsy1cg4qVE4U"
+    }
+  },
+  {
+    "index": 9,
+    "url": "https://robot-lab.onrender.com/api/auth/register",
+    "method": "POST",
+    "requestBody": {
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.9@example.com",
+      "password": "123456"
+    },
+    "statusCode": 201,
+    "body": {
+      "_id": "68fc74319a4401091f4552cc",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "tester.1761375268095.9@example.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmM3NDMxOWE0NDAxMDkxZjQ1NTJjYyIsImlhdCI6MTc2MTM3NTI4MiwiZXhwIjoxNzYxMzc4ODgyfQ.VaA3hDrTI5GgODuAieT6AuSfOc-LpT2EIY1H6Ze0iWU"
+    }
+  }
+]
